@@ -1,0 +1,111 @@
+/* ── Voice Input ──────────────────────────────────────────────── */
+.voice-input {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.voice-unsupported {
+  flex-direction: row;
+  align-items: center;
+  gap: var(--space-sm);
+  padding: var(--space-md);
+  background: rgba(245,158,11,0.08);
+  border: 1px solid rgba(245,158,11,0.2);
+  border-radius: var(--radius-md);
+}
+
+.voice-icon { font-size: 1.5rem; }
+
+.voice-msg {
+  color: var(--accent-amber);
+  font-size: 0.85rem;
+}
+
+.voice-controls {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+}
+
+/* Record button */
+.voice-btn {
+  position: relative;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  border: 2px solid var(--border-medium);
+  background: var(--bg-glass);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all var(--transition-normal);
+  flex-shrink: 0;
+}
+
+.voice-btn:hover {
+  border-color: var(--accent-indigo);
+  background: var(--bg-glass-hover);
+}
+
+.voice-btn-active {
+  border-color: var(--accent-rose);
+  background: rgba(244,63,94,0.1);
+  box-shadow: 0 0 20px rgba(244,63,94,0.2);
+}
+
+.voice-btn-icon {
+  font-size: 1.3rem;
+  position: relative;
+  z-index: 2;
+}
+
+.voice-pulse-ring {
+  position: absolute;
+  inset: -4px;
+  border-radius: 50%;
+  border: 2px solid var(--accent-rose);
+  animation: pulse-ring 1.5s ease-out infinite;
+}
+
+.voice-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.voice-label {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.voice-sublabel {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
+
+/* Transcript */
+.voice-transcript {
+  background: var(--bg-input);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: var(--space-md);
+  animation: slideDown 0.3s ease-out;
+}
+
+.voice-transcript-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--space-sm);
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.voice-transcript-text {
+  color: var(--text-primary);
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
